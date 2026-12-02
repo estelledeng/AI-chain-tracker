@@ -5,7 +5,7 @@
     "group": "official",
     "source_url": "https://nvidianews.nvidia.com/news",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Artificial Intelligence Computing Leadership from NVIDIA",
@@ -22,6 +22,26 @@
       {
         "headline": "GPU TECHNOLOGY CONFERENCE",
         "url": "https://www.nvidia.com/en-us/gtc/"
+      },
+      {
+        "headline": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+      },
+      {
+        "headline": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+      },
+      {
+        "headline": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+      },
+      {
+        "headline": "NVIDIA\u2019s Ian Buck: America\u2019s SI Factories Are Being Built at Home, and Headed to Orbit",
+        "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+      },
+      {
+        "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
       },
       {
         "headline": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
@@ -42,26 +62,6 @@
       {
         "headline": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
         "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
-      },
-      {
-        "headline": "America\u2019s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-        "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
-      },
-      {
-        "headline": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-        "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
-      },
-      {
-        "headline": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-        "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
-      },
-      {
-        "headline": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-        "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
-      },
-      {
-        "headline": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
-        "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
       }
     ]
   },
@@ -71,7 +71,7 @@
     "group": "official",
     "source_url": "https://investors.micron.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "error": "404 Client Error: Not Found for url: https://investors.micron.com/news-releases/",
     "items": []
   },
@@ -81,7 +81,7 @@
     "group": "official",
     "source_url": "https://investor.sandisk.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "error": "403 Client Error: Forbidden for url: https://investor.sandisk.com/news-releases",
     "items": []
   },
@@ -91,7 +91,7 @@
     "group": "official",
     "source_url": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Annual Reports & Proxies",
@@ -117,7 +117,7 @@
     "group": "official",
     "source_url": "https://investors.vertiv.com/news/news-details/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Uninterruptible Power Supplies (UPS)",
@@ -183,7 +183,7 @@
     "group": "official",
     "source_url": "https://pr.tsmc.com/english",
     "status": "blocked",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "error": "403 Client Error: Forbidden for url: https://pr.tsmc.com/english",
     "items": []
   },
@@ -193,7 +193,7 @@
     "group": "official",
     "source_url": "https://investor.marvell.com/news-events/press-releases",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Skip to section navigation",
@@ -214,6 +214,10 @@
       {
         "headline": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
         "url": "https://videos.marvell.com/"
+      },
+      {
+        "headline": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
       },
       {
         "headline": "Marvell and Penguin Solutions Collaborate to Address Data Center AI Memory and Accelerate Inference at Scale",
@@ -246,10 +250,6 @@
       {
         "headline": "ADDING and REPLACING Marvell Unveils Second-generation Structera X, Industry-first Six-channel CXL 3.2 Memory Expanders for AI Inference",
         "url": "https://investor.marvell.com/news-events/press-releases/detail/1037/adding-and-replacing-marvell-unveils-second-generation-structera-x-industry-first-six-channel-cxl-3-2-memory-expanders-for-ai-inference"
-      },
-      {
-        "headline": "Marvell to Showcase Open AI Infrastructure Solutions at OCP Global Summit 2026",
-        "url": "https://investor.marvell.com/news-events/press-releases/detail/1036/marvell-to-showcase-open-ai-infrastructure-solutions-at-ocp-global-summit-2026"
       }
     ]
   },
@@ -259,7 +259,7 @@
     "group": "official",
     "source_url": "https://ir.asteralabs.com/news-events/events-presentations/",
     "status": "blocked",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "error": "403 Client Error: Forbidden for url: https://ir.asteralabs.com/news-events/events-presentations/",
     "items": []
   },
@@ -269,7 +269,7 @@
     "group": "official",
     "source_url": "https://investors.credosemi.com/news-events/news",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Information Request Form",
@@ -303,7 +303,7 @@
     "group": "official",
     "source_url": "https://investor.lumentum.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "error": "404 Client Error: Not Found for url: https://investor.lumentum.com/news-releases/",
     "items": []
   },
@@ -313,7 +313,7 @@
     "group": "official",
     "source_url": "https://www.coherent.com/news",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "TIME's America's Top Manufacturers 2027 List",
@@ -379,7 +379,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/news/",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Optoelectronics Research",
@@ -445,7 +445,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/dram",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
@@ -484,7 +484,7 @@
         "url": "https://www.trendforce.com/price/battery-price/precursor_and_cathode_material"
       },
       {
-        "headline": "Early notice was announced at 17:50. (20 minutes in advance)",
+        "headline": "Early notice was announced at 14:20 (20 minutes in advance) ,next session will start at 17:50.",
         "url": "https://www.dramexchange.com/Service/Spot_Price_Notice"
       },
       {
@@ -511,7 +511,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/flash",
     "status": "success",
-    "fetched_at": "2026-12-01T11:28:15.707766+00:00",
+    "fetched_at": "2026-12-02T09:19:23.254777+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
