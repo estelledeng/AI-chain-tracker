@@ -5,7 +5,7 @@
     "group": "official",
     "source_url": "https://nvidianews.nvidia.com/news",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Artificial Intelligence Computing Leadership from NVIDIA",
@@ -22,6 +22,22 @@
       {
         "headline": "GPU TECHNOLOGY CONFERENCE",
         "url": "https://www.nvidia.com/en-us/gtc/"
+      },
+      {
+        "headline": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+      },
+      {
+        "headline": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+        "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
+      },
+      {
+        "headline": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
+      },
+      {
+        "headline": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
       },
       {
         "headline": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mission\u2019s First Year",
@@ -46,22 +62,6 @@
       {
         "headline": "NVIDIA\u2019s Ian Buck: America\u2019s SI Factories Are Being Built at Home, and Headed to Orbit",
         "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
-      },
-      {
-        "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
-      },
-      {
-        "headline": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-        "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
-      },
-      {
-        "headline": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-        "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
-      },
-      {
-        "headline": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-        "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
       }
     ]
   },
@@ -71,7 +71,7 @@
     "group": "official",
     "source_url": "https://investors.micron.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "error": "404 Client Error: Not Found for url: https://investors.micron.com/news-releases/",
     "items": []
   },
@@ -81,7 +81,7 @@
     "group": "official",
     "source_url": "https://investor.sandisk.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "error": "403 Client Error: Forbidden for url: https://investor.sandisk.com/news-releases",
     "items": []
   },
@@ -91,7 +91,7 @@
     "group": "official",
     "source_url": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Annual Reports & Proxies",
@@ -117,7 +117,7 @@
     "group": "official",
     "source_url": "https://investors.vertiv.com/news/news-details/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Uninterruptible Power Supplies (UPS)",
@@ -183,7 +183,7 @@
     "group": "official",
     "source_url": "https://pr.tsmc.com/english",
     "status": "blocked",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "error": "403 Client Error: Forbidden for url: https://pr.tsmc.com/english",
     "items": []
   },
@@ -193,7 +193,7 @@
     "group": "official",
     "source_url": "https://investor.marvell.com/news-events/press-releases",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Skip to section navigation",
@@ -259,7 +259,7 @@
     "group": "official",
     "source_url": "https://ir.asteralabs.com/news-events/events-presentations/",
     "status": "blocked",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "error": "403 Client Error: Forbidden for url: https://ir.asteralabs.com/news-events/events-presentations/",
     "items": []
   },
@@ -269,7 +269,7 @@
     "group": "official",
     "source_url": "https://investors.credosemi.com/news-events/news",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Information Request Form",
@@ -303,7 +303,7 @@
     "group": "official",
     "source_url": "https://investor.lumentum.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "error": "404 Client Error: Not Found for url: https://investor.lumentum.com/news-releases/",
     "items": []
   },
@@ -313,7 +313,7 @@
     "group": "official",
     "source_url": "https://www.coherent.com/news",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "TIME's America's Top Manufacturers 2027 List",
@@ -379,7 +379,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/news/",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Optoelectronics Research",
@@ -388,6 +388,10 @@
       {
         "headline": "ICT Applications Research",
         "url": "https://www.trendforce.com/research/tri"
+      },
+      {
+        "headline": "Wafer Fabrication / Foundry",
+        "url": "https://www.trendforce.com/research/wafer-fabrication-foundry"
       },
       {
         "headline": "Optoelectronics Research",
@@ -430,12 +434,8 @@
         "url": "https://insights.trendforce.com/p/weekly-radar-012?utm_source=tf&utm_medium=affiliate&utm_campaign=weekly-radar-012"
       },
       {
-        "headline": "[News] Tencent, Alibaba, ByteDance Reportedly Shift 2027 NVIDIA Budgets Toward Domestic Chips as U.S. Curbs Tighten",
-        "url": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
-      },
-      {
-        "headline": "[Breaking] Photoresist Squeeze Threatens China\u2019s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months",
-        "url": "https://www.trendforce.com/news/2026/12/01/breaking-photoresist-supply-squeeze-threatens-chinas-advanced-node-push-as-jsr-lead-times-reportedly-hit-4-months/"
+        "headline": "[News] Micron \u201cPretty Much Out\u201d of Mobile NAND, Pivots to AI Storage as Rivals Push Ahead",
+        "url": "https://www.trendforce.com/news/2026/12/03/news-micron-pretty-much-out-of-mobile-nand-pivots-to-ai-storage-as-rivals-push-ahead/"
       }
     ]
   },
@@ -445,7 +445,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/dram",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
@@ -484,7 +484,7 @@
         "url": "https://www.trendforce.com/price/battery-price/precursor_and_cathode_material"
       },
       {
-        "headline": "Early notice was announced at 17:50. (20 minutes in advance)",
+        "headline": "Early notice was announced at 14:20 (20 minutes in advance) ,next session will start at 17:50.",
         "url": "https://www.dramexchange.com/Service/Spot_Price_Notice"
       },
       {
@@ -511,7 +511,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/flash",
     "status": "success",
-    "fetched_at": "2026-12-03T11:53:37.858658+00:00",
+    "fetched_at": "2026-12-04T07:31:07.970576+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
