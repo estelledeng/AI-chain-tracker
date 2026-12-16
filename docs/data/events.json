@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T20:54:00.297578+00:00",
+  "generated_at": "2026-12-16T09:25:25.023854+00:00",
   "dashboard_scores": [
     {
       "ticker": "NVDA",
       "score": 50,
       "role": "Platform / AI Factory Architecture",
       "group": "Core Platform",
-      "price": 120.14,
-      "change_pct": -2.44,
+      "price": 119.13,
+      "change_pct": -3.26,
       "series": [
         122.93,
         122.59,
@@ -85,7 +85,8 @@
         120.3,
         120.38,
         120.31,
-        120.14
+        120.01,
+        119.13
       ]
     },
     {
@@ -93,8 +94,8 @@
       "score": 48,
       "role": "HBM / DRAM / NAND",
       "group": "Memory & Storage",
-      "price": 753.23,
-      "change_pct": -0.57,
+      "price": 743.75,
+      "change_pct": -1.82,
       "series": [
         771.4,
         763.47,
@@ -172,7 +173,8 @@
         756.55,
         755.97,
         755.16,
-        753.23
+        754.43,
+        743.75
       ]
     },
     {
@@ -180,8 +182,8 @@
       "score": 40,
       "role": "NAND / SSD / Inference Storage Tier",
       "group": "Memory & Storage",
-      "price": 82.81,
-      "change_pct": -4.62,
+      "price": 82.23,
+      "change_pct": -5.28,
       "series": [
         87.7,
         86.27,
@@ -202,7 +204,7 @@
         84.15,
         84.16,
         84.52,
-        85.37,
+        85.36,
         84.89,
         85.04,
         85.2,
@@ -232,7 +234,7 @@
         84.01,
         84.13,
         83.86,
-        83.58,
+        83.59,
         83.07,
         82.95,
         82.98,
@@ -259,7 +261,8 @@
         82.77,
         83.01,
         82.85,
-        82.81
+        82.79,
+        82.23
       ]
     },
     {
@@ -267,8 +270,8 @@
       "score": 70,
       "role": "AI Networking / Scale-out Fabric",
       "group": "Connectivity & Networking",
-      "price": 190.87,
-      "change_pct": -0.62,
+      "price": 190.46,
+      "change_pct": -0.83,
       "series": [
         191.28,
         190.7,
@@ -299,7 +302,7 @@
         194.13,
         193.82,
         193.74,
-        193.04,
+        193.11,
         192.25,
         191.88,
         191.72,
@@ -344,9 +347,10 @@
         191.34,
         191.63,
         191.59,
-        191.58,
+        191.66,
         191.0,
-        190.87
+        191.37,
+        190.46
       ]
     },
     {
@@ -354,8 +358,8 @@
       "score": 70,
       "role": "Power / Cooling / Deployment",
       "group": "Deployment & Upstream",
-      "price": 169.82,
-      "change_pct": -0.7,
+      "price": 168.22,
+      "change_pct": -1.64,
       "series": [
         175.25,
         173.57,
@@ -431,25 +435,26 @@
         169.31,
         169.63,
         169.49,
-        169.56,
+        169.59,
         169.78,
-        169.82
+        169.73,
+        168.22
       ]
     },
     {
       "ticker": "TSM",
-      "score": 50,
+      "score": 48,
       "role": "Foundry / Advanced Packaging",
       "group": "Deployment & Upstream",
-      "price": 320.1,
-      "change_pct": -0.4,
+      "price": 317.38,
+      "change_pct": -1.25,
       "series": [
         324.16,
         323.26,
         323.94,
         322.5,
         322.97,
-        320.86,
+        320.85,
         321.15,
         320.71,
         319.24,
@@ -520,7 +525,8 @@
         320.32,
         320.74,
         320.7,
-        320.1
+        320.29,
+        317.38
       ]
     },
     {
@@ -528,8 +534,8 @@
       "score": 50,
       "role": "Interconnect / Custom Infrastructure",
       "group": "Connectivity & Networking",
-      "price": 151.52,
-      "change_pct": 0.72,
+      "price": 149.14,
+      "change_pct": -0.86,
       "series": [
         154.12,
         153.2,
@@ -607,7 +613,8 @@
         151.79,
         151.95,
         151.88,
-        151.52
+        152.08,
+        149.14
       ]
     },
     {
@@ -615,8 +622,8 @@
       "score": 48,
       "role": "Rack-scale Connectivity / AI IO",
       "group": "Connectivity & Networking",
-      "price": 191.47,
-      "change_pct": 1.19,
+      "price": 187.65,
+      "change_pct": -0.83,
       "series": [
         193.07,
         191.65,
@@ -694,7 +701,8 @@
         191.26,
         191.5,
         191.62,
-        191.47
+        192.22,
+        187.65
       ]
     },
     {
@@ -702,8 +710,8 @@
       "score": 50,
       "role": "High-speed Interconnect / AI Fabric",
       "group": "Connectivity & Networking",
-      "price": 85.7,
-      "change_pct": 0.49,
+      "price": 84.3,
+      "change_pct": -1.15,
       "series": [
         87.97,
         87.24,
@@ -781,7 +789,8 @@
         85.36,
         85.42,
         85.56,
-        85.7
+        85.94,
+        84.3
       ]
     },
     {
@@ -789,8 +798,8 @@
       "score": 48,
       "role": "Optics / AI Data Center Connectivity",
       "group": "Connectivity & Networking",
-      "price": 588.97,
-      "change_pct": 0.63,
+      "price": 585.22,
+      "change_pct": -0.01,
       "series": [
         601.92,
         597.35,
@@ -868,7 +877,8 @@
         590.73,
         591.35,
         591.57,
-        588.97
+        589.67,
+        585.22
       ]
     },
     {
@@ -876,15 +886,15 @@
       "score": 70,
       "role": "Optics / Package Integration",
       "group": "Connectivity & Networking",
-      "price": 253.12,
-      "change_pct": -1.23,
+      "price": 251.08,
+      "change_pct": -2.02,
       "series": [
         259.38,
         255.51,
         253.65,
         252.0,
         254.24,
-        253.38,
+        253.42,
         254.35,
         252.93,
         249.9,
@@ -917,7 +927,7 @@
         250.21,
         250.2,
         250.13,
-        250.21,
+        250.39,
         251.87,
         250.41,
         250.52,
@@ -955,7 +965,8 @@
         252.14,
         252.51,
         253.07,
-        253.12
+        253.07,
+        251.08
       ]
     }
   ],
@@ -1003,7 +1014,7 @@
     {
       "name": "TSMC Press Center",
       "type": "Company source",
-      "status": "Live connected",
+      "status": "Fetch blocked",
       "endpoint": "/api/sources/tsm",
       "url": "https://pr.tsmc.com/english",
       "group": "official"
@@ -1349,8 +1360,8 @@
       "headline": "Artificial Intelligence Computing Leadership from NVIDIA",
       "text": "Artificial Intelligence Computing Leadership from NVIDIA",
       "raw_text": "Artificial Intelligence Computing Leadership from NVIDIA",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us",
       "chain_buckets": [],
@@ -1391,8 +1402,8 @@
       "headline": "Design & Pro Visualization",
       "text": "Design & Pro Visualization",
       "raw_text": "Design & Pro Visualization",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us/design-visualization/",
       "chain_buckets": [],
@@ -1433,8 +1444,8 @@
       "headline": "High Performance Computing",
       "text": "High Performance Computing",
       "raw_text": "High Performance Computing",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us/high-performance-computing/",
       "chain_buckets": [],
@@ -1475,8 +1486,8 @@
       "headline": "GPU TECHNOLOGY CONFERENCE",
       "text": "GPU TECHNOLOGY CONFERENCE",
       "raw_text": "GPU TECHNOLOGY CONFERENCE",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us/gtc/",
       "chain_buckets": [
@@ -1533,8 +1544,8 @@
       "headline": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "text": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "raw_text": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "chain_buckets": [],
@@ -1575,8 +1586,8 @@
       "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "text": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "raw_text": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "chain_buckets": [
@@ -1633,8 +1644,8 @@
       "headline": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
       "text": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
       "raw_text": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "chain_buckets": [],
@@ -1675,8 +1686,8 @@
       "headline": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "text": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "raw_text": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "chain_buckets": [],
@@ -1717,8 +1728,8 @@
       "headline": "Annual Reports & Proxies",
       "text": "Annual Reports & Proxies",
       "raw_text": "Annual Reports & Proxies",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Arista Press Releases",
       "url": "https://investors.arista.com/Financial-Information/default.aspx?section=annual-report",
       "chain_buckets": [],
@@ -1759,8 +1770,8 @@
       "headline": "Functional Vice Presidents",
       "text": "Functional Vice Presidents",
       "raw_text": "Functional Vice Presidents",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Arista Press Releases",
       "url": "https://www.arista.com/en/company/management-team/functional-vice-presidents",
       "chain_buckets": [],
@@ -1801,8 +1812,8 @@
       "headline": "Contact Technical Support",
       "text": "Contact Technical Support",
       "raw_text": "Contact Technical Support",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Arista Press Releases",
       "url": "https://www.arista.com/support/customer-support",
       "chain_buckets": [],
@@ -1839,12 +1850,12 @@
       "source_kind": "official",
       "event_type": "News / Media",
       "type": "News / Media",
-      "title": "Powered By Q4 Inc. 5.194.3.1 (opens in new window)",
-      "headline": "Powered By Q4 Inc. 5.194.3.1 (opens in new window)",
-      "text": "Powered By Q4 Inc. 5.194.3.1 (opens in new window)",
-      "raw_text": "Powered By Q4 Inc. 5.194.3.1 (opens in new window)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "title": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)",
+      "headline": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)",
+      "text": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)",
+      "raw_text": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Arista Press Releases",
       "url": "http://q4inc.com/Powered-by-Q4/",
       "chain_buckets": [
@@ -1901,8 +1912,8 @@
       "headline": "Uninterruptible Power Supplies (UPS)",
       "text": "Uninterruptible Power Supplies (UPS)",
       "raw_text": "Uninterruptible Power Supplies (UPS)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/uninterruptible-power-supplies-ups/",
       "chain_buckets": [
@@ -1959,8 +1970,8 @@
       "headline": "Static Transfer Switches",
       "text": "Static Transfer Switches",
       "raw_text": "Static Transfer Switches",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/power-transfer-switches/",
       "chain_buckets": [],
@@ -2001,8 +2012,8 @@
       "headline": "Switchgear and Switchboard",
       "text": "Switchgear and Switchboard",
       "raw_text": "Switchgear and Switchboard",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/switchgear/",
       "chain_buckets": [],
@@ -2043,8 +2054,8 @@
       "headline": "Battery Energy Storage System (BESS)",
       "text": "Battery Energy Storage System (BESS)",
       "raw_text": "Battery Energy Storage System (BESS)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/battery-energy-storage-system-bess/",
       "chain_buckets": [],
@@ -2085,8 +2096,8 @@
       "headline": "Liquid Cooling Solutions",
       "text": "Liquid Cooling Solutions",
       "raw_text": "Liquid Cooling Solutions",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/high-density-solutions/",
       "chain_buckets": [
@@ -2145,8 +2156,8 @@
       "headline": "Outdoor Packaged Systems",
       "text": "Outdoor Packaged Systems",
       "raw_text": "Outdoor Packaged Systems",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/outdoor-packaged-systems/",
       "chain_buckets": [],
@@ -2187,8 +2198,8 @@
       "headline": "Evaporative Free Cooling",
       "text": "Evaporative Free Cooling",
       "raw_text": "Evaporative Free Cooling",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/evaporative-free-cooling/",
       "chain_buckets": [
@@ -2245,8 +2256,8 @@
       "headline": "Thermal Control and Monitoring",
       "text": "Thermal Control and Monitoring",
       "raw_text": "Thermal Control and Monitoring",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/thermal-control-and-monitoring/",
       "chain_buckets": [
@@ -2293,342 +2304,6 @@
       }
     },
     {
-      "id": "tsm_1",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Engineering Performance Optimization",
-      "headline": "Engineering Performance Optimization",
-      "text": "Engineering Performance Optimization",
-      "raw_text": "Engineering Performance Optimization",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/engineering",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "tsm_2",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Agile and Intelligent Operations",
-      "headline": "Agile and Intelligent Operations",
-      "text": "Agile and Intelligent Operations",
-      "raw_text": "Agile and Intelligent Operations",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/intelligent_operations",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "tsm_3",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "University FinFET Program",
-      "headline": "University FinFET Program",
-      "text": "University FinFET Program",
-      "raw_text": "University FinFET Program",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://www.tsmc.com/english/dedicatedFoundry/services/university_program",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "tsm_4",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Corporate Governance Officer",
-      "headline": "Corporate Governance Officer",
-      "text": "Corporate Governance Officer",
-      "raw_text": "Corporate Governance Officer",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://investor.tsmc.com/english/corporate-governance-officer",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "tsm_5",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "TWSE Market Observation Post System",
-      "headline": "TWSE Market Observation Post System",
-      "text": "TWSE Market Observation Post System",
-      "raw_text": "TWSE Market Observation Post System",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://emops.twse.com.tw/server-java/t58query",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "tsm_6",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "TSMC Material Information",
-      "headline": "TSMC Material Information",
-      "text": "TSMC Material Information",
-      "raw_text": "TSMC Material Information",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://emops.twse.com.tw/server-java/t05st01_e?TYPEK=sii&co_id=2330&year=2025&month=all&step=0&query=co&colorchg=1",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "tsm_7",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Relocation to Headquarters",
-      "headline": "Relocation to Headquarters",
-      "text": "Relocation to Headquarters",
-      "raw_text": "Relocation to Headquarters",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://www.tsmc.com/english/careers/relocation_HQ.htm",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "tsm_8",
-      "company": "TSM",
-      "source_company": "TSM",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Values and Business Philosophy",
-      "headline": "Values and Business Philosophy",
-      "text": "Values and Business Philosophy",
-      "raw_text": "Values and Business Philosophy",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
-      "source": "TSMC Press Center",
-      "url": "https://www.tsmc.com/english/aboutTSMC/values",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
       "id": "mrvl_1",
       "company": "MRVL",
       "source_company": "MRVL",
@@ -2639,8 +2314,8 @@
       "headline": "Skip to section navigation",
       "text": "Skip to section navigation",
       "raw_text": "Skip to section navigation",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/#sectionNav",
       "chain_buckets": [],
@@ -2681,8 +2356,8 @@
       "headline": "PCIe and Ethernet Retimers",
       "text": "PCIe and Ethernet Retimers",
       "raw_text": "PCIe and Ethernet Retimers",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://www.marvell.com/products/pcie-ethernet-retimers.html",
       "chain_buckets": [
@@ -2742,8 +2417,8 @@
       "headline": "Transimpedance Amplifiers",
       "text": "Transimpedance Amplifiers",
       "raw_text": "Transimpedance Amplifiers",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://www.marvell.com/products/transimpedance-amplifiers.html",
       "chain_buckets": [],
@@ -2784,8 +2459,8 @@
       "headline": "Hardware Security Modules",
       "text": "Hardware Security Modules",
       "raw_text": "Hardware Security Modules",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://www.marvell.com/products/hardware-security-modules.html",
       "chain_buckets": [],
@@ -2826,8 +2501,8 @@
       "headline": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
       "text": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
       "raw_text": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://videos.marvell.com/",
       "chain_buckets": [],
@@ -2868,8 +2543,8 @@
       "headline": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
       "text": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
       "raw_text": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/detail/1047/marvell-technology-inc-declares-quarterly-dividend-payment",
       "chain_buckets": [],
@@ -2910,8 +2585,8 @@
       "headline": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
       "text": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
       "raw_text": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/detail/1046/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure",
       "chain_buckets": [],
@@ -2952,8 +2627,8 @@
       "headline": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
       "text": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
       "raw_text": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
       "chain_buckets": [],
@@ -2994,8 +2669,8 @@
       "headline": "Information Request Form",
       "text": "Information Request Form",
       "raw_text": "Information Request Form",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Credo News",
       "url": "https://investors.credosemi.com/resources/information-request-form/default.aspx",
       "chain_buckets": [],
@@ -3036,8 +2711,8 @@
       "headline": "Powered By Q4 Inc. 5.137.2.3 (opens in new window)",
       "text": "Powered By Q4 Inc. 5.137.2.3 (opens in new window)",
       "raw_text": "Powered By Q4 Inc. 5.137.2.3 (opens in new window)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Credo News",
       "url": "https://www.q4inc.com/Powered-by-Q4/",
       "chain_buckets": [
@@ -3094,8 +2769,8 @@
       "headline": "Terms of Service (opens in new window)",
       "text": "Terms of Service (opens in new window)",
       "raw_text": "Terms of Service (opens in new window)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -3136,8 +2811,8 @@
       "headline": "Privacy Policy (opens in new window)",
       "text": "Privacy Policy (opens in new window)",
       "raw_text": "Privacy Policy (opens in new window)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -3178,8 +2853,8 @@
       "headline": "Cookies (opens in new window)",
       "text": "Cookies (opens in new window)",
       "raw_text": "Cookies (opens in new window)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -3220,8 +2895,8 @@
       "headline": "Legal (opens in new window)",
       "text": "Legal (opens in new window)",
       "raw_text": "Legal (opens in new window)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -3262,8 +2937,8 @@
       "headline": "TIME's America's Top Manufacturers 2027 List",
       "text": "TIME's America's Top Manufacturers 2027 List",
       "raw_text": "TIME's America's Top Manufacturers 2027 List",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://ir.coherent.com/news-releases/news-release-details/coherent-ranks-33-times-americas-top-manufacturers-2027-list",
       "chain_buckets": [],
@@ -3304,8 +2979,8 @@
       "headline": "Communication Components",
       "text": "Communication Components",
       "raw_text": "Communication Components",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://www.coherent.com/datacenter-and-communications/communication-components.html",
       "chain_buckets": [],
@@ -3346,8 +3021,8 @@
       "headline": "Advanced Thermal Management",
       "text": "Advanced Thermal Management",
       "raw_text": "Advanced Thermal Management",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://www.coherent.com/datacenter-and-communications/advanced-thermal-management.html",
       "chain_buckets": [
@@ -3404,8 +3079,8 @@
       "headline": "Terrestrial Communications",
       "text": "Terrestrial Communications",
       "raw_text": "Terrestrial Communications",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://www.coherent.com/datacenter-communications-applications/terrestrial",
       "chain_buckets": [],
@@ -3446,8 +3121,8 @@
       "headline": "Advanced Thermal Management",
       "text": "Advanced Thermal Management",
       "raw_text": "Advanced Thermal Management",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://www.coherent.com/datacenter-communications-applications/advanced-thermal-management-application",
       "chain_buckets": [
@@ -3504,8 +3179,8 @@
       "headline": "Datacom Optical Transceivers",
       "text": "Datacom Optical Transceivers",
       "raw_text": "Datacom Optical Transceivers",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://www.coherent.com/datacenter-and-communications/optical-transceivers/datacom-optical-transceivers.html",
       "chain_buckets": [
@@ -3569,8 +3244,8 @@
       "headline": "Telecom Optical Transceivers",
       "text": "Telecom Optical Transceivers",
       "raw_text": "Telecom Optical Transceivers",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://www.coherent.com/datacenter-and-communications/optical-transceivers/telecom-optical-transceivers.html",
       "chain_buckets": [
@@ -3634,8 +3309,8 @@
       "headline": "Active Optical Cables (AOCs)",
       "text": "Active Optical Cables (AOCs)",
       "raw_text": "Active Optical Cables (AOCs)",
-      "published_at": "2026-12-15T20:53:50.320842+00:00",
-      "datetime": "2026-12-15T20:53:50.320842+00:00",
+      "published_at": "2026-12-16T09:25:15.151635+00:00",
+      "datetime": "2026-12-16T09:25:15.151635+00:00",
       "source": "Coherent News",
       "url": "https://www.coherent.com/datacenter-and-communications/interconnect-cables/active-optical-cables-aocs.html",
       "chain_buckets": [
@@ -3690,12 +3365,12 @@
     }
   ],
   "market": {
-    "updated_at": "2026-12-15T20:54:00.196634+00:00",
+    "updated_at": "2026-12-16T09:25:24.905271+00:00",
     "tickers": [
       {
         "ticker": "NVDA",
-        "price": 120.14,
-        "change_pct": -2.44,
+        "price": 119.13,
+        "change_pct": -3.26,
         "series": [
           122.93,
           122.59,
@@ -3773,14 +3448,15 @@
           120.3,
           120.38,
           120.31,
-          120.14
+          120.01,
+          119.13
         ],
         "status": "ok"
       },
       {
         "ticker": "MU",
-        "price": 753.23,
-        "change_pct": -0.57,
+        "price": 743.75,
+        "change_pct": -1.82,
         "series": [
           771.4,
           763.47,
@@ -3858,14 +3534,15 @@
           756.55,
           755.97,
           755.16,
-          753.23
+          754.43,
+          743.75
         ],
         "status": "ok"
       },
       {
         "ticker": "SNDK",
-        "price": 82.81,
-        "change_pct": -4.62,
+        "price": 82.23,
+        "change_pct": -5.28,
         "series": [
           87.7,
           86.27,
@@ -3886,7 +3563,7 @@
           84.15,
           84.16,
           84.52,
-          85.37,
+          85.36,
           84.89,
           85.04,
           85.2,
@@ -3916,7 +3593,7 @@
           84.01,
           84.13,
           83.86,
-          83.58,
+          83.59,
           83.07,
           82.95,
           82.98,
@@ -3943,14 +3620,15 @@
           82.77,
           83.01,
           82.85,
-          82.81
+          82.79,
+          82.23
         ],
         "status": "ok"
       },
       {
         "ticker": "ANET",
-        "price": 190.87,
-        "change_pct": -0.62,
+        "price": 190.46,
+        "change_pct": -0.83,
         "series": [
           191.28,
           190.7,
@@ -3981,7 +3659,7 @@
           194.13,
           193.82,
           193.74,
-          193.04,
+          193.11,
           192.25,
           191.88,
           191.72,
@@ -4026,16 +3704,17 @@
           191.34,
           191.63,
           191.59,
-          191.58,
+          191.66,
           191.0,
-          190.87
+          191.37,
+          190.46
         ],
         "status": "ok"
       },
       {
         "ticker": "VRT",
-        "price": 169.82,
-        "change_pct": -0.7,
+        "price": 168.22,
+        "change_pct": -1.64,
         "series": [
           175.25,
           173.57,
@@ -4111,23 +3790,24 @@
           169.31,
           169.63,
           169.49,
-          169.56,
+          169.59,
           169.78,
-          169.82
+          169.73,
+          168.22
         ],
         "status": "ok"
       },
       {
         "ticker": "TSM",
-        "price": 320.1,
-        "change_pct": -0.4,
+        "price": 317.38,
+        "change_pct": -1.25,
         "series": [
           324.16,
           323.26,
           323.94,
           322.5,
           322.97,
-          320.86,
+          320.85,
           321.15,
           320.71,
           319.24,
@@ -4198,14 +3878,15 @@
           320.32,
           320.74,
           320.7,
-          320.1
+          320.29,
+          317.38
         ],
         "status": "ok"
       },
       {
         "ticker": "MRVL",
-        "price": 151.52,
-        "change_pct": 0.72,
+        "price": 149.14,
+        "change_pct": -0.86,
         "series": [
           154.12,
           153.2,
@@ -4283,14 +3964,15 @@
           151.79,
           151.95,
           151.88,
-          151.52
+          152.08,
+          149.14
         ],
         "status": "ok"
       },
       {
         "ticker": "ALAB",
-        "price": 191.47,
-        "change_pct": 1.19,
+        "price": 187.65,
+        "change_pct": -0.83,
         "series": [
           193.07,
           191.65,
@@ -4368,14 +4050,15 @@
           191.26,
           191.5,
           191.62,
-          191.47
+          192.22,
+          187.65
         ],
         "status": "ok"
       },
       {
         "ticker": "CRDO",
-        "price": 85.7,
-        "change_pct": 0.49,
+        "price": 84.3,
+        "change_pct": -1.15,
         "series": [
           87.97,
           87.24,
@@ -4453,14 +4136,15 @@
           85.36,
           85.42,
           85.56,
-          85.7
+          85.94,
+          84.3
         ],
         "status": "ok"
       },
       {
         "ticker": "LITE",
-        "price": 588.97,
-        "change_pct": 0.63,
+        "price": 585.22,
+        "change_pct": -0.01,
         "series": [
           601.92,
           597.35,
@@ -4538,21 +4222,22 @@
           590.73,
           591.35,
           591.57,
-          588.97
+          589.67,
+          585.22
         ],
         "status": "ok"
       },
       {
         "ticker": "COHR",
-        "price": 253.12,
-        "change_pct": -1.23,
+        "price": 251.08,
+        "change_pct": -2.02,
         "series": [
           259.38,
           255.51,
           253.65,
           252.0,
           254.24,
-          253.38,
+          253.42,
           254.35,
           252.93,
           249.9,
@@ -4585,7 +4270,7 @@
           250.21,
           250.2,
           250.13,
-          250.21,
+          250.39,
           251.87,
           250.41,
           250.52,
@@ -4623,7 +4308,8 @@
           252.14,
           252.51,
           253.07,
-          253.12
+          253.07,
+          251.08
         ],
         "status": "ok"
       }
