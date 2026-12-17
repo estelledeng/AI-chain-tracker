@@ -5,7 +5,7 @@
     "group": "official",
     "source_url": "https://nvidianews.nvidia.com/news",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "Artificial Intelligence Computing Leadership from NVIDIA",
@@ -71,7 +71,7 @@
     "group": "official",
     "source_url": "https://investors.micron.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "error": "404 Client Error: Not Found for url: https://investors.micron.com/news-releases/",
     "items": []
   },
@@ -81,7 +81,7 @@
     "group": "official",
     "source_url": "https://investor.sandisk.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "error": "403 Client Error: Forbidden for url: https://investor.sandisk.com/news-releases",
     "items": []
   },
@@ -91,7 +91,7 @@
     "group": "official",
     "source_url": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "Annual Reports & Proxies",
@@ -117,7 +117,7 @@
     "group": "official",
     "source_url": "https://investors.vertiv.com/news/news-details/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "Uninterruptible Power Supplies (UPS)",
@@ -182,76 +182,76 @@
     "name": "TSMC Press Center",
     "group": "official",
     "source_url": "https://pr.tsmc.com/english",
-    "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
-    "items": [
-      {
-        "headline": "Engineering Performance Optimization",
-        "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/engineering"
-      },
-      {
-        "headline": "Agile and Intelligent Operations",
-        "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/intelligent_operations"
-      },
-      {
-        "headline": "University FinFET Program",
-        "url": "https://www.tsmc.com/english/dedicatedFoundry/services/university_program"
-      },
-      {
-        "headline": "Corporate Governance Officer",
-        "url": "https://investor.tsmc.com/english/corporate-governance-officer"
-      },
-      {
-        "headline": "TWSE Market Observation Post System",
-        "url": "https://emops.twse.com.tw/server-java/t58query"
-      },
-      {
-        "headline": "TSMC Material Information",
-        "url": "https://emops.twse.com.tw/server-java/t05st01_e?TYPEK=sii&co_id=2330&year=2025&month=all&step=0&query=co&colorchg=1"
-      },
-      {
-        "headline": "Relocation to Headquarters",
-        "url": "https://www.tsmc.com/english/careers/relocation_HQ.htm"
-      },
-      {
-        "headline": "Values and Business Philosophy",
-        "url": "https://www.tsmc.com/english/aboutTSMC/values"
-      },
-      {
-        "headline": "TSMC Museum of Innovation",
-        "url": "https://www.tsmcmoi.com/en/"
-      },
-      {
-        "headline": "TSMC Education and Culture Foundation",
-        "url": "https://www.tsmc.com/english/aboutTSMC/tsmc_foundation"
-      },
-      {
-        "headline": "Investor Relations, Public Relations, ESG Contacts",
-        "url": "https://www.tsmc.com/english/contact-us#investor-relations"
-      },
-      {
-        "headline": "Whistleblowing Mechanism",
-        "url": "https://www.tsmc.com/english/whistleblowing-mechanism"
-      },
-      {
-        "headline": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas (2026/12/17)",
-        "url": "https://pr.tsmc.com/english/news/3364"
-      },
-      {
-        "headline": "TSMC November 2026 Revenue Report (2026/12/10)",
-        "url": "https://pr.tsmc.com/english/news/3361"
-      }
-    ]
+    "status": "blocked",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
+    "error": "403 Client Error: Forbidden for url: https://pr.tsmc.com/english",
+    "items": []
   },
   {
     "ticker": "MRVL",
     "name": "Marvell Press Releases",
     "group": "official",
     "source_url": "https://investor.marvell.com/news-events/press-releases",
-    "status": "blocked",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
-    "error": "403 Client Error: Forbidden for url: https://investor.marvell.com/news-events/press-releases",
-    "items": []
+    "status": "success",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
+    "items": [
+      {
+        "headline": "Skip to section navigation",
+        "url": "https://investor.marvell.com/news-events/press-releases/#sectionNav"
+      },
+      {
+        "headline": "PCIe and Ethernet Retimers",
+        "url": "https://www.marvell.com/products/pcie-ethernet-retimers.html"
+      },
+      {
+        "headline": "Transimpedance Amplifiers",
+        "url": "https://www.marvell.com/products/transimpedance-amplifiers.html"
+      },
+      {
+        "headline": "Hardware Security Modules",
+        "url": "https://www.marvell.com/products/hardware-security-modules.html"
+      },
+      {
+        "headline": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
+        "url": "https://videos.marvell.com/"
+      },
+      {
+        "headline": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1047/marvell-technology-inc-declares-quarterly-dividend-payment"
+      },
+      {
+        "headline": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1046/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure"
+      },
+      {
+        "headline": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+      },
+      {
+        "headline": "Marvell and Penguin Solutions Collaborate to Address Data Center AI Memory and Accelerate Inference at Scale",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1044/marvell-and-penguin-solutions-collaborate-to-address-data-center-ai-memory-and-accelerate-inference-at-scale"
+      },
+      {
+        "headline": "Marvell Scales Connectivity to Address AI Infrastructure's Next Bottleneck at Supercomputing 2026",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026"
+      },
+      {
+        "headline": "Marvell Appoints Three New Independent Directors to its Board",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1042/marvell-appoints-three-new-independent-directors-to-its-board"
+      },
+      {
+        "headline": "Marvell Technology, Inc. Announces Conference Call to Review Third Quarter of Fiscal Year 2027 Financial Results",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+      },
+      {
+        "headline": "Marvell and Lumentum to Combine, Creating a Category Leader in AI Connectivity",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"
+      },
+      {
+        "headline": "Marvell Bolsters Connectivity Portfolio with New 3.2T Protocol-aware Retimer and Second-generation 1.6T AEC DSP",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1039/marvell-bolsters-connectivity-portfolio-with-new-3-2t-protocol-aware-retimer-and-second-generation-1-6t-aec-dsp"
+      }
+    ]
   },
   {
     "ticker": "ALAB",
@@ -259,7 +259,7 @@
     "group": "official",
     "source_url": "https://ir.asteralabs.com/news-events/events-presentations/",
     "status": "blocked",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "error": "403 Client Error: Forbidden for url: https://ir.asteralabs.com/news-events/events-presentations/",
     "items": []
   },
@@ -269,7 +269,7 @@
     "group": "official",
     "source_url": "https://investors.credosemi.com/news-events/news",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "Information Request Form",
@@ -303,7 +303,7 @@
     "group": "official",
     "source_url": "https://investor.lumentum.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "error": "404 Client Error: Not Found for url: https://investor.lumentum.com/news-releases/",
     "items": []
   },
@@ -313,7 +313,7 @@
     "group": "official",
     "source_url": "https://www.coherent.com/news",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "TIME's America's Top Manufacturers 2027 List",
@@ -379,7 +379,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/news/",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "Optoelectronics Research",
@@ -445,7 +445,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/dram",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
@@ -511,7 +511,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/flash",
     "status": "success",
-    "fetched_at": "2026-12-17T19:20:55.444478+00:00",
+    "fetched_at": "2026-12-17T22:56:56.317313+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
