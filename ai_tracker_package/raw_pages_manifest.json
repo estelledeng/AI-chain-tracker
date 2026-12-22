@@ -5,7 +5,7 @@
     "group": "official",
     "source_url": "https://nvidianews.nvidia.com/news",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Artificial Intelligence Computing Leadership from NVIDIA",
@@ -71,7 +71,7 @@
     "group": "official",
     "source_url": "https://investors.micron.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "error": "404 Client Error: Not Found for url: https://investors.micron.com/news-releases/",
     "items": []
   },
@@ -81,7 +81,7 @@
     "group": "official",
     "source_url": "https://investor.sandisk.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "error": "403 Client Error: Forbidden for url: https://investor.sandisk.com/news-releases",
     "items": []
   },
@@ -91,7 +91,7 @@
     "group": "official",
     "source_url": "https://investors.arista.com/Communications/Press-Releases-and-Events/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Annual Reports & Proxies",
@@ -117,7 +117,7 @@
     "group": "official",
     "source_url": "https://investors.vertiv.com/news/news-details/default.aspx",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Uninterruptible Power Supplies (UPS)",
@@ -183,7 +183,7 @@
     "group": "official",
     "source_url": "https://pr.tsmc.com/english",
     "status": "blocked",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "error": "403 Client Error: Forbidden for url: https://pr.tsmc.com/english",
     "items": []
   },
@@ -193,7 +193,7 @@
     "group": "official",
     "source_url": "https://investor.marvell.com/news-events/press-releases",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Skip to section navigation",
@@ -214,6 +214,10 @@
       {
         "headline": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
         "url": "https://videos.marvell.com/"
+      },
+      {
+        "headline": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
+        "url": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms"
       },
       {
         "headline": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
@@ -246,10 +250,6 @@
       {
         "headline": "Marvell and Lumentum to Combine, Creating a Category Leader in AI Connectivity",
         "url": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity"
-      },
-      {
-        "headline": "Marvell Bolsters Connectivity Portfolio with New 3.2T Protocol-aware Retimer and Second-generation 1.6T AEC DSP",
-        "url": "https://investor.marvell.com/news-events/press-releases/detail/1039/marvell-bolsters-connectivity-portfolio-with-new-3-2t-protocol-aware-retimer-and-second-generation-1-6t-aec-dsp"
       }
     ]
   },
@@ -259,7 +259,7 @@
     "group": "official",
     "source_url": "https://ir.asteralabs.com/news-events/events-presentations/",
     "status": "blocked",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "error": "403 Client Error: Forbidden for url: https://ir.asteralabs.com/news-events/events-presentations/",
     "items": []
   },
@@ -269,7 +269,7 @@
     "group": "official",
     "source_url": "https://investors.credosemi.com/news-events/news",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Information Request Form",
@@ -303,7 +303,7 @@
     "group": "official",
     "source_url": "https://investor.lumentum.com/news-releases",
     "status": "blocked",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "error": "404 Client Error: Not Found for url: https://investor.lumentum.com/news-releases/",
     "items": []
   },
@@ -312,66 +312,10 @@
     "name": "Coherent News",
     "group": "official",
     "source_url": "https://www.coherent.com/news",
-    "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
-    "items": [
-      {
-        "headline": "TIME's America's Top Manufacturers 2027 List",
-        "url": "https://ir.coherent.com/news-releases/news-release-details/coherent-ranks-33-times-americas-top-manufacturers-2027-list"
-      },
-      {
-        "headline": "Communication Components",
-        "url": "https://www.coherent.com/datacenter-and-communications/communication-components.html"
-      },
-      {
-        "headline": "Advanced Thermal Management",
-        "url": "https://www.coherent.com/datacenter-and-communications/advanced-thermal-management.html"
-      },
-      {
-        "headline": "Terrestrial Communications",
-        "url": "https://www.coherent.com/datacenter-communications-applications/terrestrial"
-      },
-      {
-        "headline": "Advanced Thermal Management",
-        "url": "https://www.coherent.com/datacenter-communications-applications/advanced-thermal-management-application"
-      },
-      {
-        "headline": "Datacom Optical Transceivers",
-        "url": "https://www.coherent.com/datacenter-and-communications/optical-transceivers/datacom-optical-transceivers.html"
-      },
-      {
-        "headline": "Telecom Optical Transceivers",
-        "url": "https://www.coherent.com/datacenter-and-communications/optical-transceivers/telecom-optical-transceivers.html"
-      },
-      {
-        "headline": "Active Optical Cables (AOCs)",
-        "url": "https://www.coherent.com/datacenter-and-communications/interconnect-cables/active-optical-cables-aocs.html"
-      },
-      {
-        "headline": "Direct Attach Cables (DACs)",
-        "url": "https://www.coherent.com/datacenter-and-communications/interconnect-cables/direct-attach-cables-dacs.html"
-      },
-      {
-        "headline": "Datacom VCSEL and Photodiodes",
-        "url": "https://www.coherent.com/datacenter-and-communications/optoelectronic-devices/datacom-vcsel-and-photodiodes.html"
-      },
-      {
-        "headline": "High-Speed Photodetectors & Receivers",
-        "url": "https://www.coherent.com/datacenter-and-communications/communication-components/high-speed-photodetectors-receivers.html"
-      },
-      {
-        "headline": "Integrated Sub-Assemblies",
-        "url": "https://www.coherent.com/datacenter-and-communications/communication-components/integrated-sub-assemblies.html"
-      },
-      {
-        "headline": "Pluggable Optical Line Systems",
-        "url": "https://www.coherent.com/datacenter-and-communications/wavelength-management/pluggable-optical-line-systems.html"
-      },
-      {
-        "headline": "Multi-Rail Optical Networking Platform",
-        "url": "https://www.coherent.com/datacenter-and-communications/wavelength-management/multi-rail-optical-networking-platform.html"
-      }
-    ]
+    "status": "blocked",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
+    "error": "503 Server Error: Service Unavailable for url: https://www.coherent.com/news",
+    "items": []
   },
   {
     "ticker": "SECTOR",
@@ -379,7 +323,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/news/",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Optoelectronics Research",
@@ -445,7 +389,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/dram",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
@@ -511,7 +455,7 @@
     "group": "industry",
     "source_url": "https://www.trendforce.com/price/flash",
     "status": "success",
-    "fetched_at": "2026-12-22T11:56:41.933764+00:00",
+    "fetched_at": "2026-12-22T18:53:05.928912+00:00",
     "items": [
       {
         "headline": "Wafer Fabrication / Foundry",
