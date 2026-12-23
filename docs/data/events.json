@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:39:55.223554+00:00",
+  "generated_at": "2026-12-23T10:56:49.031786+00:00",
   "dashboard_scores": [
     {
       "ticker": "NVDA",
@@ -7,7 +7,7 @@
       "role": "Platform / AI Factory Architecture",
       "group": "Core Platform",
       "price": 134.91,
-      "change_pct": 0.35,
+      "change_pct": 0.0,
       "series": [
         135.02,
         135.27,
@@ -95,7 +95,7 @@
       "role": "HBM / DRAM / NAND",
       "group": "Memory & Storage",
       "price": 773.92,
-      "change_pct": 2.71,
+      "change_pct": 2.08,
       "series": [
         755.5,
         767.47,
@@ -172,7 +172,7 @@
         771.53,
         771.27,
         772.72,
-        772.48,
+        772.56,
         770.33,
         773.92
       ]
@@ -183,7 +183,7 @@
       "role": "NAND / SSD / Inference Storage Tier",
       "group": "Memory & Storage",
       "price": 86.38,
-      "change_pct": 1.67,
+      "change_pct": 1.32,
       "series": [
         84.48,
         85.36,
@@ -194,7 +194,7 @@
         85.69,
         85.59,
         85.61,
-        86.21,
+        86.2,
         85.99,
         85.79,
         85.37,
@@ -260,7 +260,7 @@
         85.94,
         85.9,
         86.26,
-        86.09,
+        86.1,
         85.81,
         86.38
       ]
@@ -349,7 +349,7 @@
         225.8,
         226.07,
         225.52,
-        226.04,
+        226.01,
         226.36
       ]
     },
@@ -625,7 +625,7 @@
       "price": 208.35,
       "change_pct": -0.34,
       "series": [
-        204.74,
+        204.78,
         206.57,
         205.21,
         205.38,
@@ -883,7 +883,7 @@
     },
     {
       "ticker": "COHR",
-      "score": 70,
+      "score": 40,
       "role": "Optics / Package Integration",
       "group": "Connectivity & Networking",
       "price": 248.65,
@@ -1054,7 +1054,7 @@
     {
       "name": "Coherent News",
       "type": "Company source",
-      "status": "Live connected",
+      "status": "Fetch blocked",
       "endpoint": "/api/sources/cohr",
       "url": "https://www.coherent.com/news",
       "group": "official"
@@ -1360,8 +1360,8 @@
       "headline": "Artificial Intelligence Computing Leadership from NVIDIA",
       "text": "Artificial Intelligence Computing Leadership from NVIDIA",
       "raw_text": "Artificial Intelligence Computing Leadership from NVIDIA",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us",
       "chain_buckets": [],
@@ -1402,8 +1402,8 @@
       "headline": "Design & Pro Visualization",
       "text": "Design & Pro Visualization",
       "raw_text": "Design & Pro Visualization",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us/design-visualization/",
       "chain_buckets": [],
@@ -1444,8 +1444,8 @@
       "headline": "High Performance Computing",
       "text": "High Performance Computing",
       "raw_text": "High Performance Computing",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us/high-performance-computing/",
       "chain_buckets": [],
@@ -1486,8 +1486,8 @@
       "headline": "GPU TECHNOLOGY CONFERENCE",
       "text": "GPU TECHNOLOGY CONFERENCE",
       "raw_text": "GPU TECHNOLOGY CONFERENCE",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://www.nvidia.com/en-us/gtc/",
       "chain_buckets": [
@@ -1544,8 +1544,8 @@
       "headline": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "text": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "raw_text": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "chain_buckets": [],
@@ -1586,8 +1586,8 @@
       "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "text": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "raw_text": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "chain_buckets": [
@@ -1644,8 +1644,8 @@
       "headline": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
       "text": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
       "raw_text": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "chain_buckets": [],
@@ -1686,8 +1686,8 @@
       "headline": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "text": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "raw_text": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "NVIDIA Newsroom",
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "chain_buckets": [],
@@ -1728,8 +1728,8 @@
       "headline": "Annual Reports & Proxies",
       "text": "Annual Reports & Proxies",
       "raw_text": "Annual Reports & Proxies",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Arista Press Releases",
       "url": "https://investors.arista.com/Financial-Information/default.aspx?section=annual-report",
       "chain_buckets": [],
@@ -1770,8 +1770,8 @@
       "headline": "Functional Vice Presidents",
       "text": "Functional Vice Presidents",
       "raw_text": "Functional Vice Presidents",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Arista Press Releases",
       "url": "https://www.arista.com/en/company/management-team/functional-vice-presidents",
       "chain_buckets": [],
@@ -1812,8 +1812,8 @@
       "headline": "Contact Technical Support",
       "text": "Contact Technical Support",
       "raw_text": "Contact Technical Support",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Arista Press Releases",
       "url": "https://www.arista.com/support/customer-support",
       "chain_buckets": [],
@@ -1854,8 +1854,8 @@
       "headline": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)",
       "text": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)",
       "raw_text": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Arista Press Releases",
       "url": "http://q4inc.com/Powered-by-Q4/",
       "chain_buckets": [
@@ -1912,8 +1912,8 @@
       "headline": "Uninterruptible Power Supplies (UPS)",
       "text": "Uninterruptible Power Supplies (UPS)",
       "raw_text": "Uninterruptible Power Supplies (UPS)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/uninterruptible-power-supplies-ups/",
       "chain_buckets": [
@@ -1970,8 +1970,8 @@
       "headline": "Static Transfer Switches",
       "text": "Static Transfer Switches",
       "raw_text": "Static Transfer Switches",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/power-transfer-switches/",
       "chain_buckets": [],
@@ -2012,8 +2012,8 @@
       "headline": "Switchgear and Switchboard",
       "text": "Switchgear and Switchboard",
       "raw_text": "Switchgear and Switchboard",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/switchgear/",
       "chain_buckets": [],
@@ -2054,8 +2054,8 @@
       "headline": "Battery Energy Storage System (BESS)",
       "text": "Battery Energy Storage System (BESS)",
       "raw_text": "Battery Energy Storage System (BESS)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/battery-energy-storage-system-bess/",
       "chain_buckets": [],
@@ -2096,8 +2096,8 @@
       "headline": "Liquid Cooling Solutions",
       "text": "Liquid Cooling Solutions",
       "raw_text": "Liquid Cooling Solutions",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/high-density-solutions/",
       "chain_buckets": [
@@ -2156,8 +2156,8 @@
       "headline": "Outdoor Packaged Systems",
       "text": "Outdoor Packaged Systems",
       "raw_text": "Outdoor Packaged Systems",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/outdoor-packaged-systems/",
       "chain_buckets": [],
@@ -2198,8 +2198,8 @@
       "headline": "Evaporative Free Cooling",
       "text": "Evaporative Free Cooling",
       "raw_text": "Evaporative Free Cooling",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/evaporative-free-cooling/",
       "chain_buckets": [
@@ -2256,8 +2256,8 @@
       "headline": "Thermal Control and Monitoring",
       "text": "Thermal Control and Monitoring",
       "raw_text": "Thermal Control and Monitoring",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Vertiv News",
       "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/thermal-control-and-monitoring/",
       "chain_buckets": [
@@ -2314,8 +2314,8 @@
       "headline": "Skip to section navigation",
       "text": "Skip to section navigation",
       "raw_text": "Skip to section navigation",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/#sectionNav",
       "chain_buckets": [],
@@ -2356,8 +2356,8 @@
       "headline": "PCIe and Ethernet Retimers",
       "text": "PCIe and Ethernet Retimers",
       "raw_text": "PCIe and Ethernet Retimers",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://www.marvell.com/products/pcie-ethernet-retimers.html",
       "chain_buckets": [
@@ -2417,8 +2417,8 @@
       "headline": "Transimpedance Amplifiers",
       "text": "Transimpedance Amplifiers",
       "raw_text": "Transimpedance Amplifiers",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://www.marvell.com/products/transimpedance-amplifiers.html",
       "chain_buckets": [],
@@ -2459,8 +2459,8 @@
       "headline": "Hardware Security Modules",
       "text": "Hardware Security Modules",
       "raw_text": "Hardware Security Modules",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://www.marvell.com/products/hardware-security-modules.html",
       "chain_buckets": [],
@@ -2501,8 +2501,8 @@
       "headline": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
       "text": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
       "raw_text": "Watch the latest Marvell Essential Technology Videos WATCH NOW",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://videos.marvell.com/",
       "chain_buckets": [],
@@ -2543,8 +2543,8 @@
       "headline": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
       "text": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
       "raw_text": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms",
       "chain_buckets": [],
@@ -2585,8 +2585,8 @@
       "headline": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
       "text": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
       "raw_text": "Marvell Technology, Inc. Declares Quarterly Dividend Payment",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/detail/1047/marvell-technology-inc-declares-quarterly-dividend-payment",
       "chain_buckets": [],
@@ -2627,8 +2627,8 @@
       "headline": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
       "text": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
       "raw_text": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Marvell Press Releases",
       "url": "https://investor.marvell.com/news-events/press-releases/detail/1046/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure",
       "chain_buckets": [],
@@ -2669,8 +2669,8 @@
       "headline": "Information Request Form",
       "text": "Information Request Form",
       "raw_text": "Information Request Form",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Credo News",
       "url": "https://investors.credosemi.com/resources/information-request-form/default.aspx",
       "chain_buckets": [],
@@ -2711,8 +2711,8 @@
       "headline": "Powered By Q4 Inc. 5.137.2.3 (opens in new window)",
       "text": "Powered By Q4 Inc. 5.137.2.3 (opens in new window)",
       "raw_text": "Powered By Q4 Inc. 5.137.2.3 (opens in new window)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Credo News",
       "url": "https://www.q4inc.com/Powered-by-Q4/",
       "chain_buckets": [
@@ -2769,8 +2769,8 @@
       "headline": "Terms of Service (opens in new window)",
       "text": "Terms of Service (opens in new window)",
       "raw_text": "Terms of Service (opens in new window)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -2811,8 +2811,8 @@
       "headline": "Privacy Policy (opens in new window)",
       "text": "Privacy Policy (opens in new window)",
       "raw_text": "Privacy Policy (opens in new window)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -2853,8 +2853,8 @@
       "headline": "Cookies (opens in new window)",
       "text": "Cookies (opens in new window)",
       "raw_text": "Cookies (opens in new window)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -2895,8 +2895,8 @@
       "headline": "Legal (opens in new window)",
       "text": "Legal (opens in new window)",
       "raw_text": "Legal (opens in new window)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
+      "published_at": "2026-12-23T10:56:21.158512+00:00",
+      "datetime": "2026-12-23T10:56:21.158512+00:00",
       "source": "Credo News",
       "url": "https://credosemi.com/legal/",
       "chain_buckets": [],
@@ -2925,452 +2925,15 @@
         },
         "readthrough": []
       }
-    },
-    {
-      "id": "cohr_1",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "TIME's America's Top Manufacturers 2027 List",
-      "headline": "TIME's America's Top Manufacturers 2027 List",
-      "text": "TIME's America's Top Manufacturers 2027 List",
-      "raw_text": "TIME's America's Top Manufacturers 2027 List",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://ir.coherent.com/news-releases/news-release-details/coherent-ranks-33-times-americas-top-manufacturers-2027-list",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "cohr_2",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Communication Components",
-      "headline": "Communication Components",
-      "text": "Communication Components",
-      "raw_text": "Communication Components",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://www.coherent.com/datacenter-and-communications/communication-components.html",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "cohr_3",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Advanced Thermal Management",
-      "headline": "Advanced Thermal Management",
-      "text": "Advanced Thermal Management",
-      "raw_text": "Advanced Thermal Management",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://www.coherent.com/datacenter-and-communications/advanced-thermal-management.html",
-      "chain_buckets": [
-        "Power / Cooling"
-      ],
-      "primary_beneficiaries": [
-        "VRT"
-      ],
-      "secondary_beneficiaries": [
-        "NVDA"
-      ],
-      "keyword_hits": [
-        "thermal"
-      ],
-      "sentiment": "bullish",
-      "factor_impact": {
-        "tam": "high",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event maps most directly to Power / Cooling. Primary beneficiaries are VRT, with secondary readthrough into NVDA.",
-      "analysis": {
-        "sentiment": "bullish",
-        "direct_score": 70,
-        "matched_keywords": [
-          "thermal"
-        ],
-        "factor_impact": {
-          "tam": "high",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": [
-          {
-            "ticker": "NVDA",
-            "score": 64,
-            "summary": "COHR event may have readthrough into NVDA."
-          }
-        ]
-      }
-    },
-    {
-      "id": "cohr_4",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Terrestrial Communications",
-      "headline": "Terrestrial Communications",
-      "text": "Terrestrial Communications",
-      "raw_text": "Terrestrial Communications",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://www.coherent.com/datacenter-communications-applications/terrestrial",
-      "chain_buckets": [],
-      "primary_beneficiaries": [],
-      "secondary_beneficiaries": [],
-      "keyword_hits": [],
-      "sentiment": "mixed",
-      "factor_impact": {
-        "tam": "medium",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event does not yet strongly map to a single AI chain bucket.",
-      "analysis": {
-        "sentiment": "mixed",
-        "direct_score": 50,
-        "matched_keywords": [],
-        "factor_impact": {
-          "tam": "medium",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": []
-      }
-    },
-    {
-      "id": "cohr_5",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Advanced Thermal Management",
-      "headline": "Advanced Thermal Management",
-      "text": "Advanced Thermal Management",
-      "raw_text": "Advanced Thermal Management",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://www.coherent.com/datacenter-communications-applications/advanced-thermal-management-application",
-      "chain_buckets": [
-        "Power / Cooling"
-      ],
-      "primary_beneficiaries": [
-        "VRT"
-      ],
-      "secondary_beneficiaries": [
-        "NVDA"
-      ],
-      "keyword_hits": [
-        "thermal"
-      ],
-      "sentiment": "bullish",
-      "factor_impact": {
-        "tam": "high",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event maps most directly to Power / Cooling. Primary beneficiaries are VRT, with secondary readthrough into NVDA.",
-      "analysis": {
-        "sentiment": "bullish",
-        "direct_score": 70,
-        "matched_keywords": [
-          "thermal"
-        ],
-        "factor_impact": {
-          "tam": "high",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": [
-          {
-            "ticker": "NVDA",
-            "score": 64,
-            "summary": "COHR event may have readthrough into NVDA."
-          }
-        ]
-      }
-    },
-    {
-      "id": "cohr_6",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Datacom Optical Transceivers",
-      "headline": "Datacom Optical Transceivers",
-      "text": "Datacom Optical Transceivers",
-      "raw_text": "Datacom Optical Transceivers",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://www.coherent.com/datacenter-and-communications/optical-transceivers/datacom-optical-transceivers.html",
-      "chain_buckets": [
-        "Optics"
-      ],
-      "primary_beneficiaries": [
-        "LITE",
-        "COHR"
-      ],
-      "secondary_beneficiaries": [
-        "CRDO",
-        "ANET"
-      ],
-      "keyword_hits": [
-        "optical"
-      ],
-      "sentiment": "bullish",
-      "factor_impact": {
-        "tam": "high",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event maps most directly to Optics. Primary beneficiaries are LITE, COHR, with secondary readthrough into CRDO, ANET.",
-      "analysis": {
-        "sentiment": "bullish",
-        "direct_score": 70,
-        "matched_keywords": [
-          "optical"
-        ],
-        "factor_impact": {
-          "tam": "high",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": [
-          {
-            "ticker": "CRDO",
-            "score": 64,
-            "summary": "COHR event may have readthrough into CRDO."
-          },
-          {
-            "ticker": "ANET",
-            "score": 58,
-            "summary": "COHR event may have readthrough into ANET."
-          }
-        ]
-      }
-    },
-    {
-      "id": "cohr_7",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Telecom Optical Transceivers",
-      "headline": "Telecom Optical Transceivers",
-      "text": "Telecom Optical Transceivers",
-      "raw_text": "Telecom Optical Transceivers",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://www.coherent.com/datacenter-and-communications/optical-transceivers/telecom-optical-transceivers.html",
-      "chain_buckets": [
-        "Optics"
-      ],
-      "primary_beneficiaries": [
-        "LITE",
-        "COHR"
-      ],
-      "secondary_beneficiaries": [
-        "CRDO",
-        "ANET"
-      ],
-      "keyword_hits": [
-        "optical"
-      ],
-      "sentiment": "bullish",
-      "factor_impact": {
-        "tam": "high",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event maps most directly to Optics. Primary beneficiaries are LITE, COHR, with secondary readthrough into CRDO, ANET.",
-      "analysis": {
-        "sentiment": "bullish",
-        "direct_score": 70,
-        "matched_keywords": [
-          "optical"
-        ],
-        "factor_impact": {
-          "tam": "high",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": [
-          {
-            "ticker": "CRDO",
-            "score": 64,
-            "summary": "COHR event may have readthrough into CRDO."
-          },
-          {
-            "ticker": "ANET",
-            "score": 58,
-            "summary": "COHR event may have readthrough into ANET."
-          }
-        ]
-      }
-    },
-    {
-      "id": "cohr_8",
-      "company": "COHR",
-      "source_company": "COHR",
-      "source_kind": "official",
-      "event_type": "News / Media",
-      "type": "News / Media",
-      "title": "Active Optical Cables (AOCs)",
-      "headline": "Active Optical Cables (AOCs)",
-      "text": "Active Optical Cables (AOCs)",
-      "raw_text": "Active Optical Cables (AOCs)",
-      "published_at": "2026-12-23T03:39:43.292793+00:00",
-      "datetime": "2026-12-23T03:39:43.292793+00:00",
-      "source": "Coherent News",
-      "url": "https://www.coherent.com/datacenter-and-communications/interconnect-cables/active-optical-cables-aocs.html",
-      "chain_buckets": [
-        "Optics"
-      ],
-      "primary_beneficiaries": [
-        "LITE",
-        "COHR"
-      ],
-      "secondary_beneficiaries": [
-        "CRDO",
-        "ANET"
-      ],
-      "keyword_hits": [
-        "optical"
-      ],
-      "sentiment": "bullish",
-      "factor_impact": {
-        "tam": "high",
-        "shipment": "medium",
-        "gm": "medium",
-        "eps": "medium",
-        "timing": "medium"
-      },
-      "why_it_matters": "This event maps most directly to Optics. Primary beneficiaries are LITE, COHR, with secondary readthrough into CRDO, ANET.",
-      "analysis": {
-        "sentiment": "bullish",
-        "direct_score": 70,
-        "matched_keywords": [
-          "optical"
-        ],
-        "factor_impact": {
-          "tam": "high",
-          "shipment": "medium",
-          "gm": "medium",
-          "eps": "medium",
-          "timing": "medium"
-        },
-        "readthrough": [
-          {
-            "ticker": "CRDO",
-            "score": 64,
-            "summary": "COHR event may have readthrough into CRDO."
-          },
-          {
-            "ticker": "ANET",
-            "score": 58,
-            "summary": "COHR event may have readthrough into ANET."
-          }
-        ]
-      }
     }
   ],
   "market": {
-    "updated_at": "2026-12-23T03:39:55.118981+00:00",
+    "updated_at": "2026-12-23T10:56:48.923979+00:00",
     "tickers": [
       {
         "ticker": "NVDA",
         "price": 134.91,
-        "change_pct": 0.35,
+        "change_pct": 0.0,
         "series": [
           135.02,
           135.27,
@@ -3456,7 +3019,7 @@
       {
         "ticker": "MU",
         "price": 773.92,
-        "change_pct": 2.71,
+        "change_pct": 2.08,
         "series": [
           755.5,
           767.47,
@@ -3533,7 +3096,7 @@
           771.53,
           771.27,
           772.72,
-          772.48,
+          772.56,
           770.33,
           773.92
         ],
@@ -3542,7 +3105,7 @@
       {
         "ticker": "SNDK",
         "price": 86.38,
-        "change_pct": 1.67,
+        "change_pct": 1.32,
         "series": [
           84.48,
           85.36,
@@ -3553,7 +3116,7 @@
           85.69,
           85.59,
           85.61,
-          86.21,
+          86.2,
           85.99,
           85.79,
           85.37,
@@ -3619,7 +3182,7 @@
           85.94,
           85.9,
           86.26,
-          86.09,
+          86.1,
           85.81,
           86.38
         ],
@@ -3706,7 +3269,7 @@
           225.8,
           226.07,
           225.52,
-          226.04,
+          226.01,
           226.36
         ],
         "status": "ok"
@@ -3974,7 +3537,7 @@
         "price": 208.35,
         "change_pct": -0.34,
         "series": [
-          204.74,
+          204.78,
           206.57,
           205.21,
           205.38,
